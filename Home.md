@@ -8,17 +8,17 @@ This endpoint is used to authenticate users with their email and password. The i
 -`Content-Type: application/json`
 **Request Body:** 
 {
-  "email": "user@example.com",
-  "password": "user_password",
+  "email": "fbemail@example.com",
+  "password": "firebase_password",
   "returnSecureToken": true
 }
 **Response (Success):**
 {
-  "idToken": "token_here",
-  "email": "user@example.com",
-  "refreshToken": "refresh_token_here",
+  "idToken": "token",
+  "email": "fbmail@example.com",
+  "refreshToken": "refresh_token",
   "expiresIn": "3600",
-  "localId": "user_id_here",
+  "localId": "user_id",
   "registered": true
 }
 ## Firebase Realtime Database
